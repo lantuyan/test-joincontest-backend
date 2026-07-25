@@ -1,0 +1,14 @@
+{
+  "name": "test-joincontest-backend",
+  "version": "1.0.0",
+  "description": "Mock Backend script demonstrating how a Backend signs EIP-712 ForwardRequest and calls Relayer to join a contest gaslessly",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.0"
+  }
+}
